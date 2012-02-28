@@ -5,6 +5,7 @@ This page is dedicated to list geospatial software packages providing read and w
 * [Leica Photogrammetry Suite](http://gi.leica-geosystems.com/LGISub1x12x0.aspx) 9.1
 * [ERDAS](http://www.erdas.com/) Imagine 9.1
 * [ER Mapper](http://www.ermapper.com/) 7.1
+* [Geoweb3d](http://www.geoweb3d.com/) 3.0
 * [MapInfo](http://www.mapinfo.com/) 8.5 Pro
 * [ENVI](http://www.ittvis.com/envi/) 4.3
 * [IDL](http://www.ittvis.com/idl/) 6.3
