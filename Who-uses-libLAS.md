@@ -11,6 +11,7 @@ So, please feel free to add it to the list.
 * [University of California, Davis at the Center for Spatial Technologies and Remote Sensing (CSTARS)](http://www.cstars.ucdavis.edu/index.htm)
 * [U.S. Army Cold Regions Research and Engineering Laboratory](http://www.crrel.usace.army.mil/)
 * [Myriax](http://www.myriax.com/)
+* [RGBi Engineering] (http://www.rgbi.ca)
 
 ## Software using libLAS
 
