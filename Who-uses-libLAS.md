@@ -25,3 +25,4 @@ So, please feel free to add it to the list.
 * [ERDAS LPS](http://erdas.com/Company/News/NewsReleases/10-08-11/ERDAS_Continues_Its_Commitment_to_Promote_Open_Standards_with_LPS_eATE.aspx)
 * [Safe Software's FME](http://www.safe.com/)
 * [Scalable Algorithmics (SCALGO)](http://scalgo.com)
+* [Build A World EDU (BaW EDU)](http://edu.buildaworld.net)
